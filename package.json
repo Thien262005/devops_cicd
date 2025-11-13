@@ -1,0 +1,17 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "Một dự án demo CI/CD đơn giản",
+  "main": "index.html",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "ci",
+    "cd",
+    "devops",
+    "demo"
+  ],
+  "author": "Your Team",
+  "license": "ISC"
+}
